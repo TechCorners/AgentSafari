@@ -1,0 +1,17 @@
+[project]
+name = "agent-safari"
+version = "0.1.0"
+description = "Agent Safari is an animal-themed Google ADK-inspired repo built with Python."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+agentsafari = "main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
